@@ -1,20 +1,38 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+
+# Sahly Web | سهلي Web
+
+### Fast. Easy. Professional. (سرعة • سهولة • احترافية)
+
+Web design and development studio. We build fast, modern websites, online stores and custom web systems in Arabic and English.
+
+[Website](https://sahly-web.github.io/sahlyweb/) | [LinkedIn](https://www.linkedin.com/in/yousef-elkassass-079205453/) | [WhatsApp](https://wa.me/201500522825)
+
 </div>
 
-# Run and deploy your AI Studio app
+## What we build
+- Company and portfolio websites that present your work clearly
+- Online stores that show your products and take orders
+- Custom web systems such as booking, attendance tracking, CRM and internal tools
 
-This contains everything you need to run your app locally.
+## Live projects
+Every project below runs in the browser. Click the demo to try it.
 
-View your app in AI Studio: https://ai.studio/apps/efd9d402-90fc-42bb-8fef-41640ed3ef82
+| Project | What it does | Demo | Code |
+|---|---|---|---|
+| Appointment Booking System | Services, live time slots, no double bookings | [Demo](https://sahly-web.github.io/booking-system/) | [Code](https://github.com/Sahly-Web/booking-system) |
+| Online Store | Catalog, search, cart and checkout | [Demo](https://sahly-web.github.io/online-store/) | [Code](https://github.com/Sahly-Web/online-store) |
+| Invoice Generator | Tax, discount, print to PDF, history | [Demo](https://sahly-web.github.io/invoice-generator/) | [Code](https://github.com/Sahly-Web/invoice-generator) |
+| Kanban Task Board | Drag and drop task management | [Demo](https://sahly-web.github.io/kanban-board/) | [Code](https://github.com/Sahly-Web/kanban-board) |
+| Finance Tracker | Income, expenses, charts, CSV export | [Demo](https://sahly-web.github.io/finance-tracker/) | [Code](https://github.com/Sahly-Web/finance-tracker) |
+| Restaurant Menu and Orders | Table ordering with a kitchen board | [Demo](https://sahly-web.github.io/restaurant-menu-orders/) | [Code](https://github.com/Sahly-Web/restaurant-menu-orders) |
+| Attendance Tracker | Check in and out, hours, CSV export | [Demo](https://sahly-web.github.io/attendance-tracker/) | [Code](https://github.com/Sahly-Web/attendance-tracker) |
+| CRM Lead Pipeline | Sales stages and deal values | [Demo](https://sahly-web.github.io/crm-lead-pipeline/) | [Code](https://github.com/Sahly-Web/crm-lead-pipeline) |
+| Real Estate Listings | Filters, sorting, favorites, mortgage estimate | [Demo](https://sahly-web.github.io/real-estate-listings/) | [Code](https://github.com/Sahly-Web/real-estate-listings) |
+| Course Learning Dashboard | Lessons, progress and quiz | [Demo](https://sahly-web.github.io/course-learning-dashboard/) | [Code](https://github.com/Sahly-Web/course-learning-dashboard) |
 
-## Run Locally
+## Tech
+HTML, CSS, JavaScript, responsive design, Arabic and English (RTL), day and night modes.
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Work with us
+Send us your idea and we will suggest the best way to build it. WhatsApp: +20 150 052 2825
