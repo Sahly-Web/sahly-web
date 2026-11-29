@@ -6,7 +6,7 @@
 
 Web design and development studio. We build fast, modern websites, online stores and custom web systems in Arabic and English.
 
-[Website](https://sahly-web.github.io/sahlyweb/) | [LinkedIn](https://www.linkedin.com/in/yousef-elkassass-079205453/) | [WhatsApp](https://wa.me/201500522825)
+[Website](https://sahly-web.github.io/sahlyweb/) | [LinkedIn](https://www.linkedin.com/in/yousef-elkassass-079205453/) | [X](https://x.com/sahlyweb) | [WhatsApp](https://wa.me/201500522825)
 
 </div>
 
